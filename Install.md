@@ -1,7 +1,19 @@
 By Design your folder structure needs to be as such:
 
-e.g. running from a folder in your desktop
+Place BungeeMultiConsole.exe in a folder as a sibling to your \Servers folder:
 
+
+    Servers\
+    BungeeMultiConsole.exe
+
+
+### Start BungeeMultiConsole.exe
+
+# Yup. It's that easy.
+
+when you start BungeeMultiConsole.exe, it will scan the Servers\ directory for any folders inside. Each folder will become a tab in the GUI.
+
+e.g. running from a folder in your desktop
 
     Desktop
     │
